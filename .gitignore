@@ -1,0 +1,19 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor artifacts
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Environment & secrets
+.env
+.env.*
